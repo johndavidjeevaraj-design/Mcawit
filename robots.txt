@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://physical-friday-790457.framer.app/sitemap.xml

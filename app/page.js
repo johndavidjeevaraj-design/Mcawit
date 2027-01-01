@@ -93,11 +93,79 @@ function Hero() {
   );
 }
 
+function WhatWeDo() {
+  const capabilities = [
+    {
+      number: "01",
+      title: "Digital products",
+      description: "Thoughtful software experiences built around real needs.",
+    },
+    {
+      number: "02",
+      title: "AI & intelligent systems",
+      description: "Practical applications of automation and machine intelligence.",
+    },
+    {
+      number: "03",
+      title: "Technology research",
+      description: "Exploring ideas and technical directions beyond the obvious.",
+    },
+    {
+      number: "04",
+      title: "Engineering & platforms",
+      description: "Reliable foundations for products that can grow.",
+    },
+  ];
+
+  return (
+    <section className="what-we-do" id="services" aria-labelledby="what-we-do-title">
+      <div className="what-we-do-inner">
+        <div className="section-index">
+          <span className="section-index-line" />
+          <span>01 / WHAT WE DO</span>
+        </div>
+
+        <div className="what-we-do-main">
+          <div className="what-we-do-heading">
+            <p className="section-kicker">IDEAS INTO ENGINEERED REALITY</p>
+            <h2 id="what-we-do-title">
+              Technology with purpose.
+              <br />
+              <span>Products with possibility.</span>
+            </h2>
+            <p className="what-we-do-description">
+              Our work sits at the intersection of software engineering,
+              intelligent systems, and emerging technology. This is the
+              foundation we are building on.
+            </p>
+          </div>
+
+          <div className="capability-grid">
+            {capabilities.map((item) => (
+              <article className="capability-card" key={item.number}>
+                <div className="capability-card-top">
+                  <span className="capability-number">{item.number}</span>
+                  <span className="capability-arrow" aria-hidden="true">↗</span>
+                </div>
+                <div>
+                  <h3>{item.title}</h3>
+                  <p>{item.description}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 export default function HomePage() {
   return (
     <main className="page-shell">
       <Header />
       <Hero />
+      <WhatWeDo />
     </main>
   );
 }
